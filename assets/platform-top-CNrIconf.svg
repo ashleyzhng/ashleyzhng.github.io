@@ -1,0 +1,13 @@
+<svg width="1120" height="120" viewBox="0 0 1120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Photo carousel">
+<g id="State=Turn 1">
+<ellipse id="Platform top" cx="560" cy="60" rx="560" ry="60" fill="url(#paint0_linear_59_2401)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_59_2401" x1="560" y1="0" x2="560" y2="120" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F8E3E0"/>
+<stop offset="1" stop-color="#E9BFCA"/>
+</linearGradient>
+</defs>
+</svg>

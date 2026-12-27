@@ -1,0 +1,64 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="500" height="500" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Globe glass, front" filter="url(#filter0_iii_0_260)">
+<rect width="500" height="500" rx="250" fill="url(#paint0_radial_0_260)"/>
+<g id="Reflection, big" filter="url(#filter1_f_0_260)">
+<path d="M62 214C74 132 130 72 212 50C238 44 244 58 224 68C156 98 112 146 94 222C86 250 56 246 62 214Z" fill="url(#paint1_linear_0_260)"/>
+</g>
+<g id="Reflection, dot" filter="url(#filter2_f_0_260)">
+<ellipse cx="76" cy="282" rx="10" ry="14" fill="white" fill-opacity="0.75"/>
+</g>
+<g id="Reflection, bounce" filter="url(#filter3_f_0_260)">
+<path d="M446 300C430 372 380 428 312 450C380 436 446 384 462 306C464 292 450 288 446 300Z" fill="#FFE7DC" fill-opacity="0.75"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_iii_0_260" x="-16" y="-22" width="530" height="538" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="2.5"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.9 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_260"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="14" dy="16"/>
+<feGaussianBlur stdDeviation="15"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.55 0"/>
+<feBlend mode="normal" in2="effect1_innerShadow_0_260" result="effect2_innerShadow_0_260"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-16" dy="-22"/>
+<feGaussianBlur stdDeviation="22"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.419608 0 0 0 0 0.247059 0 0 0 0 0.4 0 0 0 0.38 0"/>
+<feBlend mode="normal" in2="effect2_innerShadow_0_260" result="effect3_innerShadow_0_260"/>
+</filter>
+<filter id="filter1_f_0_260" x="58.2125" y="45.5556" width="180.692" height="198.169" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1.5" result="effect1_foregroundBlur_0_260"/>
+</filter>
+<filter id="filter2_f_0_260" x="64" y="266" width="24" height="32" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1" result="effect1_foregroundBlur_0_260"/>
+</filter>
+<filter id="filter3_f_0_260" x="308" y="288.895" width="158.194" height="165.105" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_0_260"/>
+</filter>
+<radialGradient id="paint0_radial_0_260" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(250 250) scale(250)">
+<stop stop-color="white" stop-opacity="0"/>
+<stop offset="0.74" stop-color="white" stop-opacity="0"/>
+<stop offset="0.88" stop-color="#F6E3F2" stop-opacity="0.22"/>
+<stop offset="0.965" stop-color="#C9A6CF" stop-opacity="0.42"/>
+<stop offset="1" stop-color="#8D668F" stop-opacity="0.55"/>
+</radialGradient>
+<linearGradient id="paint1_linear_0_260" x1="86.1686" y1="76.0083" x2="222.81" y2="200.223" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.95"/>
+<stop offset="1" stop-color="white" stop-opacity="0.25"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,13 @@
+<svg width="1120" height="148" viewBox="0 0 1120 148" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Photo carousel">
+<g id="State=Turn 1">
+<path id="Platform side" d="M0 60C0 44.087 58.9998 28.8258 164.02 17.5736C269.041 6.32141 411.479 0 560 0C708.521 0 850.959 6.32141 955.98 17.5736C1061 28.8258 1120 44.087 1120 60V88C1120 103.913 1061 119.174 955.98 130.426C850.959 141.679 708.521 148 560 148C411.479 148 269.041 141.679 164.02 130.426C58.9998 119.174 0 103.913 0 88V60Z" fill="url(#paint0_linear_59_2401)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_59_2401" x1="560" y1="0" x2="560" y2="148" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E7B7C3"/>
+<stop offset="1" stop-color="#9C6480"/>
+</linearGradient>
+</defs>
+</svg>

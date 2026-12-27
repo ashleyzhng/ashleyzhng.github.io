@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ashley Zhong</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Ashley Zhong designs things, then builds them. Studying Systems Design Engineering at the University of Waterloo." />
+    <meta name="theme-color" content="#6c5663" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      // Uses the visitor's saved colors right away, so the loading page already matches them.
+      try {
+        const { css } = JSON.parse(localStorage.getItem('theme'));
+        for (const name in css) document.documentElement.style.setProperty(name, css[name]);
+      } catch {}
+      // The stars get their full show once per visit. After that, loading stays quiet unless it is slow.
+      try {
+        if (sessionStorage.getItem('visited')) document.documentElement.classList.add('quiet-loader');
+        sessionStorage.setItem('visited', 'yes');
+      } catch {}
+    </script>
+    <style>.loader{z-index:50;background:linear-gradient(transparent 55%, var(--floor-soft,#deb1bd)), radial-gradient(62% 60% at 50% 40%, var(--aura-centre,#ffeede), var(--aura-middle,#ffdcd8) 45%, var(--aura-edge,#fffdfc));color:var(--ink,#402719);transition:opacity .55s;position:fixed;inset:0;overflow:hidden}.quiet-loader .loader{animation:.3s .6s both loader-late}.loader--done{opacity:0;pointer-events:none}@keyframes loader-late{0%{opacity:0}}.loader i{background:var(--star-4,#c97a96);opacity:.2;border-radius:99px;animation:1.5s ease-in-out infinite alternate breathe;position:absolute}.loader .loader__header{background:var(--header,#6c5663);opacity:1;border-radius:0;height:88px;animation:none;inset:0 0 auto}.loader__name{height:128px;top:calc(50% - 118px);border-radius:40px!important}@keyframes breathe{to{opacity:.1}}.loader__sky{width:360px;height:150px;margin:-165px -180px 0;position:absolute;top:50%;left:50%}.loader__sky svg{width:46px;height:46px;animation:land 1s cubic-bezier(.3, 0, .6, 1) calc(var(--n) * .17s) both, hop 1.5s ease-in-out calc(1.4s + var(--n) * .12s) infinite;position:absolute;overflow:visible}.loader__sky path{fill:var(--star-1,#fff6e9);stroke:var(--star-4,#c97a96);stroke-width:5px}.loader__sky .tail{stroke:none;fill:var(--star-3,#efa9bc);animation:tail 1s ease-in calc(var(--n) * .17s) both}@keyframes land{0%{opacity:0;transform:translate(560px,-560px)rotate(-40deg)}20%{opacity:1}70%{transform:translate(0)scale(1.18,.78)}84%{transform:translateY(-14px)scale(.95,1.06)}to{transform:none}}@keyframes hop{25%{translate:0 -9px}50%,to{translate:0}}@keyframes tail{0%,45%{opacity:.65}68%,to{opacity:0}}.loader--done .loader__sky svg{translate:calc((var(--n) - 2) * 90px) -70px;transition:translate .55s ease-in,scale .55s;animation:none;scale:.3}.loader p{text-align:center;margin:0;font:700 25px Playpen Sans Variable,ui-rounded,Comic Sans MS,cursive;position:absolute;top:calc(50% - 6px);left:0;right:0}@media (width<=760px){.loader .loader__header{height:72px}.loader__name{height:90px}.loader__sky{scale:.85}.loader p{font-size:21px}}@media (prefers-reduced-motion:reduce){.loader *{animation:none!important}.loader .tail{opacity:0}}</style>
+    <script type="module" crossorigin src="./assets/index-DcEv2Zob.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BeYgCvbN.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <div class="loader" id="loader" role="status">
+      <i class="loader__header"></i>
+      <i class="loader__name" style="left: 10%; width: 36%"></i>
+      <i class="loader__name" style="left: 50.5%; width: 39%"></i>
+      <i style="left: 32%; width: 36%; top: calc(50% + 60px); height: 26px"></i>
+      <i style="left: 25%; width: 50%; top: calc(50% + 106px); height: 16px"></i>
+      <i style="left: 30%; width: 40%; top: calc(50% + 134px); height: 16px"></i>
+      <div class="loader__sky" id="loader-stars" aria-hidden="true"></div>
+      <p>Catching a few stars...</p>
+    </div>
+    <script>
+      // Five shooting stars that land in an arc.
+      document.getElementById('loader-stars').innerHTML = [[0, 78], [78, 30], [157, 12], [236, 30], [314, 78]]
+        .map(([left, top], n) => `<svg viewBox="0 0 128 128" style="--n:${n};left:${left}px;top:${top}px"><path class="tail" d="M50 44 420 -330 84 84Z"/><path d="M54.5 18.6C60.8 9.4 67.2 9.4 73.5 18.6L82.5 31.8C85.2 35.7 88.9 38.4 93.5 39.7L108.8 44.2C119.5 47.4 121.5 53.4 114.6 62.3L104.9 74.9C102 78.7 100.6 83 100.7 87.8L101.2 103.8C101.5 114.9 96.4 118.7 85.8 114.9L70.8 109.6C66.3 108 61.7 108 57.2 109.6L42.2 114.9C31.7 118.7 26.5 114.9 26.8 103.8L27.3 87.8C27.4 83 26 78.7 23.1 74.9L13.4 62.3C6.5 53.4 8.5 47.4 19.2 44.2L34.5 39.7C39.1 38.4 42.8 35.7 45.5 31.8Z"/></svg>`)
+        .join('');
+      // If the site still isn't here after 12 seconds, say so instead of catching stars forever.
+      setTimeout(() => {
+        const words = document.querySelector('#loader:not(.loader--done) p');
+        if (words) words.innerHTML = 'This is taking a while. <a href="" style="color: inherit">Try again</a>';
+      }, 12000);
+    </script>
+  </body>
+</html>
